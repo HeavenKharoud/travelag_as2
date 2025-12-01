@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Journey | Meridian Sol Travel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Meridian Sol</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="packages.html" class="">Packages</a></li>
+                <li><a href="booking.html" class="active">Book Now</a></li>
+                <li><a href="gallery.html" class="">Gallery</a></li>
+                <li><a href="contact.html" class="">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Begin Your Bespoke Journey</h2>
+
+        <form action="#" method="POST" style="max-width: 600px; margin: 0 auto; padding: 30px; background-color: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);">
+            
+            <div style="margin-bottom: 20px;">
+                <label for="name" style="display: block; margin-bottom: 8px; font-weight: bold;">Full Name:</label>
+                <input type="text" id="name" name="name" required style="width: 100%; padding: 10px; border: 1px solid var(--color-light-accent); border-radius: 4px;">
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <label for="dates" style="display: block; margin-bottom: 8px; font-weight: bold;">Preferred Travel Dates:</label>
+                <input type="date" id="dates" name="dates" required style="width: 100%; padding: 10px; border: 1px solid var(--color-light-accent); border-radius: 4px;">
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <label for="destination" style="display: block; margin-bottom: 8px; font-weight: bold;">Destination Preference:</label>
+                <select id="destination" name="destination" required style="width: 100%; padding: 10px; border: 1px solid var(--color-light-accent); border-radius: 4px; background-color: white;">
+                    <option value="">-- Select a Region --</option>
+                    <option value="europe">Europe (Mediterranean)</option>
+                    <option value="africa">Africa (Safari)</option>
+                    <option value="asia">Asia (Wellness & Culture)</option>
+                    <option value="other">Other/Custom Request</option>
+                </select>
+            </div>
+
+            <div style="margin-bottom: 30px;">
+                <label for="package" style="display: block; margin-bottom: 8px; font-weight: bold;">Package Selection:</label>
+                <select id="package" name="package" required style="width: 100%; padding: 10px; border: 1px solid var(--color-light-accent); border-radius: 4px; background-color: white;">
+                    <option value="">-- Select a Package Type --</option>
+                    <option value="coast">The Azure Coast</option>
+                    <option value="safari">African Wilderness Safari</option>
+                    <option value="himalayan">Himalayan Retreat</option>
+                    <option value="custom">Custom Itinerary</option>
+                </select>
+            </div>
+
+            <div style="text-align: center;">
+                <button type="submit" class="btn-primary" style="border: none; cursor: pointer;">Submit Inquiry</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meridian Sol. Luxury Travel Redefined.</p>
+    </footer>
+
+</body>
+</html>
